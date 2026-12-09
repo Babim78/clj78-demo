@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+
+<html lang="fr">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
+<title>Dossier d'adhésion &amp; fiche sanitaire — CLJ78</title>
+<link href="assets/css/minion.css" rel="stylesheet"/>
+</head>
+<body><div style="background:#17304e;color:#fff;text-align:center;padding:9px 14px;font:600 14px system-ui;position:relative;z-index:5">CLJ78 — Démonstration : photos et inscriptions non activées.</div>
+<div aria-hidden="true" class="float-deco" id="float-deco"></div>
+<a class="skip-link" href="#main">Aller au contenu principal</a>
+<div class="demo-banner">📋 Dossier d'adhésion enfants CLJ 78 · Modèle officiel · Paiement HelloAsso</div>
+<header class="clj-header" data-state="closed">
+<div class="clj-header__inner">
+<a class="clj-logo" href="index.html"><span class="clj-logo__mark"></span><span class="clj-logo__text">CLJ78<small>POLICE · JEUNESSE</small></span></a>
+<nav class="clj-nav clj-nav--desktop">
+<ul class="clj-nav__list">
+<li><a class="clj-nav__link" href="index.html">Accueil</a></li>
+<li><a class="clj-nav__link" href="le-clj.html">Le CLJ</a></li>
+<li><a class="clj-nav__link" href="activites.html">Activités</a></li>
+<li><a class="clj-nav__link" href="programme.html">Programme</a></li>
+<li><a class="clj-nav__link is-active" href="adhesion.html">Adhérer</a></li>
+<li><a class="clj-nav__link" href="actualites.html">Actu</a></li>
+<li><a class="clj-nav__link" href="galerie.html">Galerie</a></li>
+<li><a class="clj-nav__link" href="contact.html">Contact</a></li>
+</ul>
+</nav>
+<div class="clj-header__cta">
+<a class="btn btn--ghost btn--sm" href="espace-famille.html">Mon espace</a>
+<button class="clj-burger"><span></span><span></span><span></span></button>
+</div>
+</div>
+</header>
+<main id="main">
+<section class="form-hero">
+<div class="form-hero__bg" style="background:linear-gradient(135deg,#1E40AF 0%,#002395 50%,#D7263D 100%)"></div>
+<div class="form-hero__inner container">
+<span class="hero__badge">★ DOSSIER OFFICIEL ★</span>
+<h1 class="form-hero__title">
+      Dossier d'adhésion<br/><em>enfants CLJ 78</em>
+</h1>
+<p class="form-hero__lead">
+      📌 Basé sur le modèle officiel du CLJ78 (homologué SDJES78). 4 sections, ~15 min pour remplir en famille.
+    </p>
+<ul class="form-hero__toc">
+<li><span>1</span> Identité du mineur</li>
+<li><span>2</span> Vaccinations + Fiche médicale</li>
+<li><span>3</span> Recommandations &amp; Responsables</li>
+<li><span>4</span> Signatures + Paiement HelloAsso</li>
+</ul>
+</div>
+</section>
+<section class="section">
+<div class="container">
+<!-- Sommaire cliquable -->
+<nav class="form-toc">
+<a href="#sec1"><span>1</span> Identité du mineur</a>
+<a href="#sec2"><span>2</span> Vaccinations</a>
+<a href="#sec3"><span>3</span> Renseignements médicaux</a>
+<a href="#sec4"><span>4</span> Allergies</a>
+<a href="#sec5"><span>5</span> Recommandations utiles</a>
+<a href="#sec6"><span>6</span> Responsables du mineur</a>
+<a href="#sec7"><span>7</span> Médecin traitant</a>
+<a href="#sec8"><span>8</span> Signatures &amp; Paiement</a>
+</nav>
+<form class="form form-official" id="clj-form" novalidate="" onsubmit="return false;">
+<!-- ====== SECTION 1 : Identité du mineur ====== -->
+<section class="form-section" id="sec1">
+<header class="form-section__head">
+<span class="form-section__num">1</span>
+<h2>Identité du mineur</h2>
+<span class="form-section__ask">★</span>
+</header>
+<p class="form-section__lead">Renseigne l'identité complète de l'enfant qui va adhérer au CLJ78.</p>
+<div class="grid-2">
+<label class="field"><span class="field__label">NOM <em>*</em></span>
+<input disabled="disabled" name="enfant_nom" placeholder="MARTIN" required="" type="text"/>
+</label>
+<label class="field"><span class="field__label">Prénom <em>*</em></span>
+<input disabled="disabled" name="enfant_prenom" placeholder="Léo" required="" type="text"/>
+</label>
+</div>
+<div class="grid-2">
+<label class="field"><span class="field__label">Date de naissance <em>*</em></span>
+<input disabled="disabled" name="enfant_naissance" required="" type="date"/>
+</label>
+<label class="field"><span class="field__label">Sexe</span>
+<select disabled="disabled" name="enfant_sexe">
+<option value="M">Masculin</option>
+<option value="F">Féminin</option>
+<option value="X">Autre / Ne se prononce pas</option>
+</select>
+</label>
+</div>
+<div class="grid-2">
+<label class="field"><span class="field__label">Lieu de naissance</span>
+<input disabled="disabled" name="enfant_lieu" placeholder="Versailles (78)" type="text"/>
+</label>
+<label class="field"><span class="field__label">Nationalité</span>
+<select disabled="disabled" name="enfant_nat">
+<option>Française</option>
+<option>Européenne</option>
+<option>Autre (préciser)</option>
+</select>
+</label>
+</div>
+<label class="field"><span class="field__label">Adresse complète du mineur</span>
+<input disabled="disabled" name="enfant_adresse" placeholder="N° et rue, code postal, ville" type="text"/>
+</label>
+<div class="grid-2">
+<label class="field"><span class="field__label">Établissement scolaire</span>
+<input disabled="disabled" name="enfant_ecole" placeholder="ex. Collège Rabelais, Trappes" type="text"/>
+</label>
+<label class="field"><span class="field__label">Classe / Niveau</span>
+<input disabled="disabled" name="enfant_classe" placeholder="ex. 4ème B" type="text"/>
+</label>
+</div>
+</section>
+<!-- ====== SECTION 2 : Vaccinations ====== -->
+<section class="form-section" id="sec2">
+<header class="form-section__head">
+<span class="form-section__num">2</span>
+<h2>Vaccinations</h2>
+<span class="form-section__ask">⚕</span>
+</header>
+<p class="form-section__lead"><strong>⚠ Renseigne le carnet de santé ou le carnet de vaccinations.</strong> Si le mineur n'a pas les vaccins <strong>obligatoires</strong>, joindre un certificat médical de contre-indication.</p>
+<table class="vaccin-table">
+<thead>
+<tr>
+<th colspan="4">🩺 VACCINS OBLIGATOIRES</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th>Vaccin</th>
+<th>Oui</th><th>Non</th>
+<th>Dates des derniers rappels</th>
+</tr>
+<tr>
+<th scope="row">Diphtérie</th>
+<td><label class="rad"><input disabled="disabled" name="v_diphterie" type="radio" value="oui"/>✓</label></td>
+<td><label class="rad"><input disabled="disabled" name="v_diphterie" type="radio" value="non"/>✗</label></td>
+<td><input disabled="disabled" name="v_diphterie_date" type="date"/></td>
+</tr>
+<tr>
+<th scope="row">Tétanos</th>
+<td><label class="rad"><input disabled="disabled" name="v_tetanos" type="radio" value="oui"/>✓</label></td>
+<td><label class="rad"><input disabled="disabled" name="v_tetanos" type="radio" value="non"/>✗</label></td>
+<td><input disabled="disabled" name="v_tetanos_date" type="date"/></td>
+</tr>
+<tr>
+<th scope="row">Poliomyélite</th>
+<td><label class="rad"><input disabled="disabled" name="v_polio" type="radio" value="oui"/>✓</label></td>
+<td><label class="rad"><input disabled="disabled" name="v_polio" type="radio" value="non"/>✗</label></td>
+<td><input disabled="disabled" name="v_polio_date" type="date"/></td>
+</tr>
+</tbody>
+<thead>
+<tr><th colspan="4">💉 VACCINS RECOMMANDÉS</th></tr>
+</thead>
+<tbody>
+<tr>
+<th>Vaccin</th>
+<th>Oui</th><th>Non</th>
+<th>Dates</th>
+</tr>
+<tr>
+<th scope="row">Coqueluche</th>
+<td><label class="rad"><input disabled="disabled" name="v_coqueluche" type="radio" value="oui"/>✓</label></td>
+<td><label class="rad"><input disabled="disabled" name="v_coqueluche" type="radio" value="non"/>✗</label></td>
+<td><input disabled="disabled" name="v_coqueluche_date" type="date"/></td>
+</tr>
+<tr>
+<th scope="row">Haemophilus</th>
+<td><label class="rad"><input disabled="disabled" name="v_haemophilus" type="radio" value="oui"/>✓</label></td>
+<td><label class="rad"><input disabled="disabled" name="v_haemophilus" type="radio" value="non"/>✗</label></td>
+<td><input disabled="disabled" name="v_haemophilus_date" type="date"/></td>
+</tr>
+<tr>
+<th scope="row">Rubéole-Oreillons-Rougeole (ROR)</th>
+<td><label class="rad"><input disabled="disabled" name="v_ror" type="radio" value="oui"/>✓</label></td>
+<td><label class="rad"><input disabled="disabled" name="v_ror" type="radio" value="non"/>✗</label></td>
+<td><input disabled="disabled" name="v_ror_date" type="date"/></td>
+</tr>
+<tr>
+<th scope="row">Hépatite B</th>
+<td><label class="rad"><input disabled="disabled" name="v_hepatite" type="radio" value="oui"/>✓</label></td>
+<td><label class="rad"><input disabled="disabled" name="v_hepatite" type="radio" value="non"/>✗</label></td>
+<td><input disabled="disabled" name="v_hepatite_date" type="date"/></td>
+</tr>
+<tr>
+<th scope="row">Pneumocoque</th>
+<td><label class="rad"><input disabled="disabled" name="v_pneumo" type="radio" value="oui"/>✓</label></td>
+<td><label class="rad"><input disabled="disabled" name="v_pneumo" type="radio" value="non"/>✗</label></td>
+<td><input disabled="disabled" name="v_pneumo_date" type="date"/></td>
+</tr>
+<tr>
+<th scope="row">BCG</th>
+<td><label class="rad"><input disabled="disabled" name="v_bcg" type="radio" value="oui"/>✓</label></td>
+<td><label class="rad"><input disabled="disabled" name="v_bcg" type="radio" value="non"/>✗</label></td>
+<td><input disabled="disabled" name="v_bcg_date" type="date"/></td>
+</tr>
+<tr>
+<th scope="row">Autres (préciser)</th>
+<td><label class="rad"><input disabled="disabled" name="v_autres_oui" type="radio" value="oui"/>✓</label></td>
+<td><label class="rad"><input disabled="disabled" name="v_autres_oui" type="radio" value="non"/>✗</label></td>
+<td><input disabled="disabled" name="v_autres" placeholder="HPV, Méningocoque, etc." type="text"/></td>
+</tr>
+</tbody>
+</table>
+<p class="form-section__alert">⚠ Si le mineur n'a pas les vaccins <strong>obligatoires</strong>, joindre un <strong>certificat médical de contre-indication</strong>.</p>
+<label class="field"><span class="field__label">📎 Joindre la copie du carnet de vaccinations</span>
+<input accept="image/*,.pdf" disabled="disabled" name="carnet_vaccin" type="file"/>
+</label>
+</section>
+<!-- ====== SECTION 3 : Renseignements médicaux ====== -->
+<section class="form-section form-section--alert" id="sec3">
+<header class="form-section__head">
+<span class="form-section__num">3</span>
+<h2>Renseignements médicaux</h2>
+<span class="form-section__ask">⚕</span>
+</header>
+<p class="form-section__lead"><strong>🔒 Infos strictement confidentielles.</strong> Réservées à l'équipe d'encadrement (Policiers diplômés PSC1/BAFA).</p>
+<div class="grid-2">
+<label class="field"><span class="field__label">⚖️ Poids</span>
+<div style="display:flex;gap:8px;align-items:center">
+<input disabled="disabled" max="200" min="10" name="poids" placeholder="ex. 45" type="number"/>
+<span style="font-weight:800">kg</span>
+</div>
+</label>
+<label class="field"><span class="field__label">📏 Taille</span>
+<div style="display:flex;gap:8px;align-items:center">
+<input disabled="disabled" max="220" min="80" name="taille" placeholder="ex. 160" type="number"/>
+<span style="font-weight:800">cm</span>
+</div>
+</label>
+</div>
+<div class="form-callout">
+<p><strong>Suit-il un traitement médical pendant le séjour ?</strong></p>
+<div class="radio-row">
+<label class="radx"><input disabled="disabled" name="traitement" type="radio" value="oui"/> <span>Oui</span></label>
+<label class="radx"><input checked="" disabled="disabled" name="traitement" type="radio" value="non"/> <span>Non</span></label>
+</div>
+<p class="form-callout__hint">Si oui, joindre une <strong>ordonnance récente</strong> et les médicaments correspondants (boîtes marquées au nom de l'enfant avec la notice).</p>
+</div>
+<label class="field"><span class="field__label">💊 Si oui : nom du traitement + posologie</span>
+<input disabled="disabled" name="traitement_detail" placeholder="ex. Ventoline 2 bouffées si crise d'asthme" type="text"/>
+</label>
+<label class="field"><span class="field__label">📄 Joindre l'ordonnance</span>
+<input accept="image/*,.pdf" disabled="disabled" name="ordonnance" type="file"/>
+</label>
+<div class="alert alert--info">
+<div class="alert__icon">i</div>
+<p><strong>Aucun médicament ne pourra être administré sans ordonnance.</strong> Merci de joindre tous les documents nécessaires.</p>
+</div>
+</section>
+<!-- ====== SECTION 4 : Allergies ====== -->
+<section class="form-section" id="sec4">
+<header class="form-section__head">
+<span class="form-section__num">4</span>
+<h2>Allergies</h2>
+<span class="form-section__ask">⚠️</span>
+</header>
+<p class="form-section__lead">Coche les allergies connues de l'enfant. Si oui, joindre un <strong>certificat médical</strong> précisant la cause, les signes évocateurs et la conduite à tenir.</p>
+<table class="vaccin-table">
+<tbody>
+<tr>
+<th scope="row">🥗 Alimentaires</th>
+<td>
+<div class="radio-row">
+<label class="radx"><input disabled="disabled" name="a_alim" type="radio" value="oui"/> <span>Oui</span></label>
+<label class="radx"><input checked="" disabled="disabled" name="a_alim" type="radio" value="non"/> <span>Non</span></label>
+</div>
+</td>
+<td><input disabled="disabled" name="a_alim_detail" placeholder="ex. Arachides, fruits à coque, gluten…" type="text"/></td>
+</tr>
+<tr>
+<th scope="row">💊 Médicamenteuses</th>
+<td>
+<div class="radio-row">
+<label class="radx"><input disabled="disabled" name="a_med" type="radio" value="oui"/> <span>Oui</span></label>
+<label class="radx"><input checked="" disabled="disabled" name="a_med" type="radio" value="non"/> <span>Non</span></label>
+</div>
+</td>
+<td><input disabled="disabled" name="a_med_detail" placeholder="ex. Pénicilline, aspirine…" type="text"/></td>
+</tr>
+<tr>
+<th scope="row">🌿 Autres (animaux, plantes, pollen)</th>
+<td>
+<div class="radio-row">
+<label class="radx"><input disabled="disabled" name="a_autres" type="radio" value="oui"/> <span>Oui</span></label>
+<label class="radx"><input checked="" disabled="disabled" name="a_autres" type="radio" value="non"/> <span>Non</span></label>
+</div>
+</td>
+<td><input disabled="disabled" name="a_autres_detail" placeholder="ex. Piqûres de guêpes, poils de chat, pollen…" type="text"/></td>
+</tr>
+</tbody>
+</table>
+<label class="field"><span class="field__label">📎 Joindre le certificat médical d'allergie</span>
+<input accept="image/*,.pdf" disabled="disabled" name="certif_allergie" type="file"/>
+</label>
+<!-- BLOC VENTOLINE / PAI / LUNETTES (médical emblématique) -->
+<div class="m-block m-block--cop">
+<h4>⚡ Situations médicales particulières</h4>
+<label class="checkbox"><input disabled="disabled" name="m_pai" type="checkbox"/> <span>L'enfant a un <strong>PAI</strong> (Projet d'Accueil Individualisé)</span></label>
+<label class="checkbox"><input disabled="disabled" name="m_ventoline" type="checkbox"/> <span>Ventoline / Asthme connu</span></label>
+<label class="checkbox"><input disabled="disabled" name="m_diabete" type="checkbox"/> <span>Diabète (type 1 ou 2)</span></label>
+<label class="checkbox"><input disabled="disabled" name="m_epilepsie" type="checkbox"/> <span>Épilepsie / Convulsions</span></label>
+<label class="checkbox"><input disabled="disabled" name="m_lunettes" type="checkbox"/> <span>Port de lunettes / lentilles</span></label>
+<label class="checkbox"><input disabled="disabled" name="m_dentaire" type="checkbox"/> <span>Appareil dentaire</span></label>
+<label class="checkbox"><input disabled="disabled" name="m_auditif" type="checkbox"/> <span>Appareil auditif</span></label>
+<label class="checkbox"><input disabled="disabled" name="m_enervesie" type="checkbox"/> <span>Énurésie nocturne</span></label>
+</div>
+</section>
+<!-- ====== SECTION 5 : Recommandations ====== -->
+<section class="form-section" id="sec5">
+<header class="form-section__head">
+<span class="form-section__num">5</span>
+<h2>Problèmes de santé &amp; recommandations</h2>
+<span class="form-section__ask">📝</span>
+</header>
+<p class="form-section__lead"><strong>Le mineur présente-t-il un problème de santé</strong> dont l'encadrement doit avoir connaissance (difficulté particulière, sommeil, comportement, etc.) ?</p>
+<div class="form-callout">
+<div class="radio-row" style="margin-bottom:14px">
+<label class="radx"><input disabled="disabled" name="pb_sante" type="radio" value="oui"/> <span>Oui</span></label>
+<label class="radx"><input checked="" disabled="disabled" name="pb_sante" type="radio" value="non"/> <span>Non</span></label>
+</div>
+<textarea disabled="disabled" name="pb_sante_detail" placeholder="Décrivez le problème de santé, les recommandations particulières, le port de lunettes, d'appareil dentaire ou auditif, comportement, difficultés de sommeil, énurésie nocturne, etc." rows="4"></textarea>
+</div>
+<label class="field"><span class="field__label">💬 Autres informations utiles à l'encadrement</span>
+<textarea disabled="disabled" name="reco_utiles" placeholder="Astuces, peurs, régimes, passions, déclenchements à éviter…" rows="3"></textarea>
+</label>
+</section>
+<!-- ====== SECTION 6 : Responsables du mineur ====== -->
+<section class="form-section" id="sec6">
+<header class="form-section__head">
+<span class="form-section__num">6</span>
+<h2>Responsables du mineur</h2>
+<span class="form-section__ask">👨‍👩‍👧</span>
+</header>
+<!-- Responsable 1 -->
+<div class="resp-card">
+<h3 class="resp-card__title">👤 Responsable N°1</h3>
+<div class="grid-2">
+<label class="field"><span class="field__label">NOM <em>*</em></span>
+<input disabled="disabled" name="resp1_nom" required="" type="text"/>
+</label>
+<label class="field"><span class="field__label">Prénom <em>*</em></span>
+<input disabled="disabled" name="resp1_prenom" required="" type="text"/>
+</label>
+</div>
+<label class="field"><span class="field__label">Lien avec le mineur</span>
+<select disabled="disabled" name="resp1_lien">
+<option>Père</option><option>Mère</option>
+<option>Tuteur légal</option><option>Grand-parent</option>
+<option>Famille d'accueil</option><option>Autre</option>
+</select>
+</label>
+<label class="field"><span class="field__label">Adresse <em>*</em></span>
+<input disabled="disabled" name="resp1_adresse" placeholder="N° rue, code postal, ville" required="" type="text"/>
+</label>
+<div class="grid-3">
+<label class="field"><span class="field__label">📞 Tél. domicile</span>
+<input disabled="disabled" name="resp1_tel_domicile" placeholder="01 23 45 67 89" type="tel"/>
+</label>
+<label class="field"><span class="field__label">📞 Tél. travail</span>
+<input disabled="disabled" name="resp1_tel_travail" placeholder="01 23 45 67 89" type="tel"/>
+</label>
+<label class="field"><span class="field__label">📱 Tél. portable</span>
+<input disabled="disabled" name="resp1_tel_portable" placeholder="06 12 34 56 78" required="" type="tel"/>
+</label>
+</div>
+<label class="field"><span class="field__label">📧 Email</span>
+<input disabled="disabled" name="resp1_email" placeholder="nom@exemple.fr" type="email"/>
+</label>
+<label class="checkbox"><input checked="" disabled="disabled" name="resp1_facturation" type="checkbox"/> <span>Adresse de facturation principale pour HelloAsso</span></label>
+</div>
+<!-- Responsable 2 -->
+<div class="resp-card">
+<h3 class="resp-card__title">👤 Responsable N°2 <span style="font-size:.78rem;font-weight:700;color:var(--text-muted)">— Facultatif</span></h3>
+<div class="grid-2">
+<label class="field"><span class="field__label">NOM</span>
+<input disabled="disabled" name="resp2_nom" type="text"/>
+</label>
+<label class="field"><span class="field__label">Prénom</span>
+<input disabled="disabled" name="resp2_prenom" type="text"/>
+</label>
+</div>
+<label class="field"><span class="field__label">Lien avec le mineur</span>
+<select disabled="disabled" name="resp2_lien">
+<option>Mère</option><option>Père</option>
+<option>Tuteur légal</option><option>Grand-parent</option>
+<option>Famille d'accueil</option><option>Autre</option>
+</select>
+</label>
+<label class="field"><span class="field__label">Adresse</span>
+<input disabled="disabled" name="resp2_adresse" placeholder="N° rue, code postal, ville" type="text"/>
+</label>
+<div class="grid-3">
+<label class="field"><span class="field__label">📞 Tél. domicile</span>
+<input disabled="disabled" name="resp2_tel_domicile" type="tel"/>
+</label>
+<label class="field"><span class="field__label">📞 Tél. travail</span>
+<input disabled="disabled" name="resp2_tel_travail" type="tel"/>
+</label>
+<label class="field"><span class="field__label">📱 Tél. portable</span>
+<input disabled="disabled" name="resp2_tel_portable" type="tel"/>
+</label>
+</div>
+<label class="field"><span class="field__label">📧 Email</span>
+<input disabled="disabled" name="resp2_email" type="email"/>
+</label>
+</div>
+<!-- Personne à contacter en urgence -->
+<div class="resp-card">
+<h3 class="resp-card__title">🚑 Personne à contacter en cas d'urgence</h3>
+<div class="grid-2">
+<label class="field"><span class="field__label">NOM &amp; Prénom</span>
+<input disabled="disabled" name="urgence_nom" placeholder="ex. Marie Martin" type="text"/>
+</label>
+<label class="field"><span class="field__label">Lien</span>
+<input disabled="disabled" name="urgence_lien" placeholder="ex. Tante" type="text"/>
+</label>
+</div>
+<div class="grid-2">
+<label class="field"><span class="field__label">Téléphone principal</span>
+<input disabled="disabled" name="urgence_tel1" type="tel"/>
+</label>
+<label class="field"><span class="field__label">Téléphone secondaire</span>
+<input disabled="disabled" name="urgence_tel2" type="tel"/>
+</label>
+</div>
+</div>
+</section>
+<!-- ====== SECTION 7 : Médecin traitant ====== -->
+<section class="form-section" id="sec7">
+<header class="form-section__head">
+<span class="form-section__num">7</span>
+<h2>Médecin traitant</h2>
+<span class="form-section__ask">👨‍⚕️</span>
+</header>
+<div class="grid-2">
+<label class="field"><span class="field__label">NOM du médecin</span>
+<input disabled="disabled" name="medecin_nom" placeholder="Dr Martin" type="text"/>
+</label>
+<label class="field"><span class="field__label">Téléphone</span>
+<input disabled="disabled" name="medecin_tel" placeholder="01 23 45 67 89" type="tel"/>
+</label>
+</div>
+<label class="field"><span class="field__label">Adresse du cabinet</span>
+<input disabled="disabled" name="medecin_adresse" placeholder="Adresse du cabinet médical" type="text"/>
+</label>
+<label class="field"><span class="field__label">N° Sécurité sociale du mineur</span>
+<input disabled="disabled" name="num_ss" pattern="[0-9 ]+" placeholder="ex. 1 04 06 78 012 345 67" type="text"/>
+</label>
+<label class="field"><span class="field__label">📎 Joindre la carte de mutuelle / assurance</span>
+<input accept="image/*,.pdf" disabled="disabled" name="carte_mutuelle" type="file"/>
+</label>
+</section>
+<!-- ====== SECTION 8 : Signatures & Paiement ====== -->
+<section class="form-section form-section--final" id="sec8">
+<header class="form-section__head">
+<span class="form-section__num">8</span>
+<h2>Engagements &amp; paiement</h2>
+<span class="form-section__ask">✓</span>
+</header>
+<!-- Engagements -->
+<div class="form-callout form-callout--lg">
+<h4>📜 Engagement du responsable légal</h4>
+<p>Je soussigné(e) <strong>M./Mme</strong> :</p>
+<label class="field" style="margin-top:8px"><span class="field__label">Votre nom (responsable légal)</span>
+<input disabled="disabled" name="engagement_nom" required="" type="text"/>
+</label>
+<p>déclare <strong>exacts</strong> les renseignements portés sur cette fiche et <strong>m'engage à les réactualiser</strong> si nécessaire. J'autorise le responsable de l'accueil de loisirs à prendre, le cas échéant, toutes mesures rendues nécessaires selon l'état de santé de ce mineur.</p>
+</div>
+<!-- Règlement intérieur -->
+<h3 class="form-section__sub">📋 Acceptation du règlement intérieur</h3>
+<label class="checkbox"><input disabled="disabled" name="reg_1" required="" type="checkbox"/> <span><strong>J'ai lu et j'accepte le règlement intérieur</strong> du CLJ78 (13 articles, affiché au centre et signé après lecture).</span></label>
+<label class="checkbox"><input disabled="disabled" name="reg_2" type="checkbox"/> <span>J'autorise mon enfant à participer aux <strong>sorties et activités</strong>.</span></label>
+<label class="checkbox"><input disabled="disabled" name="reg_3" type="checkbox"/> <span>J'autorise les <strong>déplacements en minibus / transports en commun</strong>.</span></label>
+<label class="checkbox"><input disabled="disabled" name="reg_4" required="" type="checkbox"/> <span>J'autorise les <strong>soins médicaux d'urgence</strong> (SAMU, hôpital).</span></label>
+<label class="checkbox"><input disabled="disabled" name="reg_5" type="checkbox"/> <span>J'autorise le CLJ à prendre et diffuser des <strong>photos / vidéos</strong> (non obligatoire).</span></label>
+<label class="checkbox"><input disabled="disabled" name="reg_6" type="checkbox"/> <span>J'accepte que mes données soient traitées pour la gestion de l'adhésion (RGPD).</span></label>
+<label class="field"><span class="field__label">📎 Je joins une photo d'identité récente du mineur</span>
+<input accept="image/*" disabled="disabled" name="photo_identite" type="file"/>
+</label>
+<label class="field"><span class="field__label">📎 Je joins le règlement intérieur signé</span>
+<input accept="image/*,.pdf" disabled="disabled" name="reglement_signe" type="file"/>
+</label>
+<!-- Signatures -->
+<div class="signature-grid">
+<label class="field"><span class="field__label">Date d'aujourd'hui</span>
+<input disabled="disabled" name="date_signature" required="" type="date"/>
+</label>
+<label class="field"><span class="field__label">Lieu</span>
+<input disabled="disabled" name="lieu_signature" placeholder="ex. Versailles" type="text"/>
+</label>
+</div>
+<label class="field field--signature">
+<span class="field__label">✍️ Votre signature (tapez votre nom complet pour valider)</span>
+<input disabled="disabled" name="signature" placeholder="Tapez ici votre nom complet comme signature" required="" type="text"/>
+</label>
+<!-- Paiement HelloAsso -->
+<div class="payment-card">
+<h3>💳 Paiement HelloAsso</h3>
+<div class="payment-card__row"><span>Adhésion annuelle CLJ78 2026-2027</span><span><strong>1,00 €</strong></span></div>
+<div class="payment-card__row"><span>Cotisation hebdomadaire</span><span><strong>5,00 €</strong></span></div>
+<div class="payment-card__row payment-card__row--sub"><span>Total dû pour la 1ère semaine</span><span><strong>6,00 €</strong></span></div>
+<p class="hint" style="text-align:center">🔒 Paiement sécurisé · HelloAsso est <strong>100% gratuit</strong> pour les associations.<br/>
+          Aucune commission. CB, virement, paiement en plusieurs fois.</p>
+<a aria-disabled="true" class="btn btn--cop btn--lg btn--block" href="#" onclick="event.preventDefault()" rel="noopener" target="_blank" title="Lien non actif dans la démonstration">
+            ★ PAYER 6€ VIA HELLOASSO
+          </a>
+<p style="text-align:center;font-size:.85rem;margin-top:14px">
+            📍 URL à configurer dans ton compte HelloAsso :<br/>
+<code style="background:var(--cream);padding:4px 8px;border-radius:4px;font-size:.8rem;word-break:break-all">https://www.helloasso.com/associations/CLJ78/formulaires/adhesion</code>
+</p>
+</div>
+<div style="display:flex;gap:14px;flex-wrap:wrap;justify-content:flex-end">
+<button class="btn btn--ghost" onclick="window.print()" type="button">🖨 Imprimer</button>
+<button class="btn btn--alert" type="reset">↺ Réinitialiser</button>
+<button class="btn btn--cop btn--lg" disabled="disabled" type="submit">★ ENVOYER LE DOSSIER</button>
+</div>
+<p class="hint" style="text-align:center;margin-top:18px">
+          Le dossier est ensuite validé par l'équipe sous 48h ouvrées.<br/>
+          Tu reçois un email avec l'accès à ton <a href="espace-famille.html">espace famille</a>.
+        </p>
+</section>
+</form>
+</div>
+</section>
+<!-- Règlement intérieur en consultation -->
+<section class="section section--alt">
+<div class="container" style="max-width:920px">
+<span class="section-eyebrow">📑 Document</span>
+<h2 class="section-title">Règlement intérieur</h2>
+<p class="section-lead">Résumé des <strong>13 articles</strong> qui régissent le CLJ78 (homologué SDJES78).</p>
+<div class="reg-block">
+<p><strong>Article 1 :</strong> Le Centre Départemental de Loisirs Jeunes des YVELINES — CLJ78 est situé 105 rue des prés aux bois, 78220 VIROFLAY. L'accueil des jeunes et les activités se déroulent au Gymnase Jean GUIMIER (10 rue Eugène Delacroix) et au stade G CHANSAC (92 rue de Monfort, 78190 TRAPPES).</p>
+<p><strong>Article 2 :</strong> Le CLJ78 est un centre d'accueil de loisirs sans hébergement habilité par le Service Départemental à la Jeunesse, à l'Engagement et aux Sports des Yvelines (SDJES78), subventionné par différents organismes.</p>
+<p><strong>Article 3 :</strong> Le Directeur du CLJ78 (titulaire BAFA Directeur), les directeurs de sites et les animateurs spécialisés sont des <strong>Policiers diplômés</strong> suivant les activités, conformément à la réglementation Jeunesse et Sports.</p>
+<p><strong>Article 4 :</strong> Le CLJ78 fonctionne les vacances d'été (zone C) de 10h→12h30 et 14h→18h, et les autres vacances de 10h→12h30 et 14h→17h30, hormis les journées particulières définies par les responsables.</p>
+<p><strong>Article 5 :</strong> Le CLJ78 est ouvert aux jeunes de <strong>10 à 17 ans</strong> moyennant une cotisation d'adhésion de 1 €, puis une cotisation hebdomadaire de 5 €. Inscription conditionnée à l'autorisation parentale, la fiche sanitaire, le carnet de santé à jour et une photo d'identité.</p>
+<p><strong>Article 6 :</strong> Structure d'accueil collectif de mineurs, sans discrimination. Le port de signes religieux ne doit pas aller à l'encontre des règles d'hygiène/sécurité/tranquillité.</p>
+<p><strong>Article 7 :</strong> Les activités sont encadrées pendant les heures d'ouverture, sous la responsabilité des animateurs, en correspondance avec la réglementation en vigueur et une tenue adaptée.</p>
+<p><strong>Article 8 :</strong> Si le jeune quitte les lieux d'activité sans informer le directeur, il est placé sous la responsabilité civile de ses parents/tuteurs.</p>
+<p><strong>Article 9 :</strong> La Direction du Centre dégage toute responsabilité en cas d'incident en dehors du Centre ou des lieux d'activités encadrées.</p>
+<p><strong>Article 10 :</strong> Les adhérents ne sont pas tenus de fréquenter le centre tous les jours. Toute inscription à une activité nécessite le respect strict des horaires.</p>
+<p><strong>Article 11 :</strong> Le CLJ78 peut recevoir des groupes constitués issus d'autres associations. Maximum 8 enfants par animateur extérieur.</p>
+<p><strong>Article 12 :</strong> Le matériel doit être utilisé avec soin pour l'activité prévue, et rangé après.</p>
+<p><strong>Article 13 :</strong> Chaque enfant s'engage à respecter : le règlement intérieur, les règles d'utilisation des équipements, la discipline des activités, les règles d'intervention des secours.</p>
+<p class="reg-block__alert">⚠️ En cas de non-respect, tout adhérent peut être <strong>exclu temporairement ou définitivement par le Directeur</strong>, sans remboursement.</p>
+</div>
+</div>
+</section>
+</main>
+<div class="seven8-credit">
+<div class="seven8-credit__brand">
+<span class="badge-mini">MADE BY</span>
+<b>SEVEN8-TECHNOLOGY</b>
+<span style="font-size:.7rem;opacity:.8">★ 2026 ★</span>
+</div>
+</div>
+<footer class="footer"><div class="footer__inner"><div class="footer__brand"><a class="clj-logo" href="index.html"><span class="clj-logo__mark"></span><span class="clj-logo__text">CLJ78<small>POLICE · JEUNESSE</small></span></a><p class="footer__tagline">★ LA JEUNESSE EST NOTRE FORCE ★</p></div><div class="footer__col"><h4>Le CLJ</h4><ul><li><a href="le-clj.html">Notre projet</a></li></ul></div><div class="footer__col"><h4>Activités</h4><ul><li><a href="activites.html">Catalogue</a></li></ul></div><div class="footer__col"><h4>Adhérer</h4><ul><li><a href="adhesion.html">Inscription</a></li><li><a aria-disabled="true" href="#" onclick="event.preventDefault()" target="_blank" title="Lien non actif dans la démonstration">HelloAsso</a></li></ul></div></div><div class="footer__bar"><div class="footer__bar-inner"><small>© 2026 CLJ78 — Démo · Dossier d'adhésion adapté au modèle officiel</small></div></div></footer>
+<nav class="mobile-nav"><a class="mobile-nav__item" href="index.html"><span class="mobile-nav__icon">⌂</span>Accueil</a><a class="mobile-nav__item" href="activites.html"><span class="mobile-nav__icon">⚡</span>Activités</a><a class="mobile-nav__item is-active" href="adhesion.html"><span class="mobile-nav__icon">✎</span>Adhérer</a><a class="mobile-nav__item" href="espace-famille.html"><span class="mobile-nav__icon">◉</span>Espace</a><a class="mobile-nav__item" href="contact.html"><span class="mobile-nav__icon">✉</span>Contact</a></nav>
+<button class="to-top">↑</button>
+<script src="assets/js/minion.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+
+<html lang="fr">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
+<title>Programme — CLJ78</title>
+<link href="assets/css/minion.css" rel="stylesheet"/>
+</head>
+<body><div style="background:#17304e;color:#fff;text-align:center;padding:9px 14px;font:600 14px system-ui;position:relative;z-index:5">CLJ78 — Démonstration : photos et inscriptions non activées.</div>
+<div aria-hidden="true" class="float-deco" id="float-deco"></div>
+<a class="skip-link" href="#main">Aller au contenu principal</a>
+<div class="demo-banner">📅 Calendrier des activités</div>
+<header class="clj-header" data-state="closed">
+<div class="clj-header__inner">
+<a class="clj-logo" href="index.html"><span class="clj-logo__mark"></span><span class="clj-logo__text">CLJ78<small>Police · Jeunesse</small></span></a>
+<nav class="clj-nav clj-nav--desktop">
+<ul class="clj-nav__list">
+<li><a class="clj-nav__link" href="index.html">Accueil</a></li>
+<li><a class="clj-nav__link" href="le-clj.html">Le CLJ</a></li>
+<li><a class="clj-nav__link" href="activites.html">Activités</a></li>
+<li><a class="clj-nav__link is-active" href="programme.html">Programme</a></li>
+<li><a class="clj-nav__link" href="adhesion.html">Adhérer</a></li>
+<li><a class="clj-nav__link" href="actualites.html">Actu</a></li>
+<li><a class="clj-nav__link" href="galerie.html">Galerie</a></li>
+<li><a class="clj-nav__link" href="contact.html">Contact</a></li>
+</ul>
+</nav>
+<div class="clj-header__cta">
+<a class="btn btn--ghost btn--sm" href="espace-famille.html">Mon espace</a>
+<a class="btn btn--cop btn--sm" href="adhesion.html">Adhérer</a>
+<button class="clj-burger"><span></span><span></span><span></span></button>
+</div>
+</div>
+</header>
+<main id="main">
+<section class="section" style="padding:60px 0">
+<div class="container">
+<span class="section-eyebrow">Calendrier</span>
+<h1 class="section-title" style="font-size:clamp(2.4rem,6vw,4.4rem)">Le <em>programme</em></h1>
+<p class="section-lead">Toutes les activités à venir, classées par jour. Filtre par âge, catégorie ou lieu.</p>
+</div>
+</section>
+<section class="section section--alt">
+<div class="container">
+<form class="filters" onsubmit="event.preventDefault()">
+<label class="field"><span class="field__label">Recherche</span><input class="field__input" id="clj-prog-search" placeholder="Ex : Kayak, VTT, foot..." type="search"/></label>
+<label class="field"><span class="field__label">Catégorie</span><select class="field__input" id="clj-prog-cat"><option value="">Toutes</option><option value="sport">Sport</option><option value="aventure">Aventure</option><option value="nautique">Nautique</option><option value="culture">Culture</option><option value="creatif">Créatif</option><option value="citoyennete">Citoyenneté</option><option value="prevention">Prévention</option></select></label>
+<label class="field"><span class="field__label">Lieu</span><select class="field__input"><option>Tous</option><option>Base nautique</option><option>Forêt</option><option>Stade</option><option>Centre CLJ</option></select></label>
+</form>
+<div class="prog-day"><div class="prog-day__head"><h3>Lundi 14 juillet</h3><span class="prog-day__count">1 ACTIVITÉ</span></div>
+<a class="slot" data-cats="citoyennete" data-title="Découverte des métiers" href="activite.html"><span class="slot__time">10:00</span><span class="slot__title">Découverte des métiers</span><span class="slot__seats">23 PLACES</span></a>
+</div>
+<div class="prog-day"><div class="prog-day__head"><h3>Mardi 15 juillet</h3><span class="prog-day__count">2 ACTIVITÉS</span></div>
+<a class="slot" data-cats="sport" data-title="VTT Forêt" href="activite.html"><span class="slot__time">10:00</span><span class="slot__title">VTT – Forêt</span><span class="slot__seats">10 PLACES</span></a>
+<a class="slot" data-cats="creatif" data-title="Atelier Vidéo" href="activite.html"><span class="slot__time">14:00</span><span class="slot__title">Atelier Vidéo</span><span class="slot__seats">4 PLACES</span></a>
+</div>
+<div class="prog-day"><div class="prog-day__head"><h3>Mercredi 16 juillet</h3><span class="prog-day__count">1 ACTIVITÉ</span></div>
+<a class="slot is-full" data-cats="culture" data-title="Escape Game" href="activite.html"><span class="slot__time">18:00</span><span class="slot__title">Escape Game Mobile</span><span class="slot__seats">COMPLET</span></a>
+</div>
+<div class="prog-day"><div class="prog-day__head"><h3>Vendredi 18 juillet</h3><span class="prog-day__count">2 ACTIVITÉS</span></div>
+<a class="slot" data-cats="nautique" data-title="Kayak Aventure" href="activite.html"><span class="slot__time">09:30</span><span class="slot__title">Kayak Aventure</span><span class="slot__seats">4 PLACES</span></a>
+<a class="slot" data-cats="prevention" data-title="Initiation Secourisme" href="activite.html"><span class="slot__time">14:00</span><span class="slot__title">Initiation Secourisme</span><span class="slot__seats">6 PLACES</span></a>
+</div>
+<div class="prog-day"><div class="prog-day__head"><h3>Samedi 19 juillet</h3><span class="prog-day__count">2 ACTIVITÉS</span></div>
+<a class="slot" data-cats="sport" data-title="Beach Volley" href="activite.html"><span class="slot__time">15:00</span><span class="slot__title">Beach Volley</span><span class="slot__seats">10 PLACES</span></a>
+<a class="slot" data-cats="culture" data-title="Escape Game" href="activite.html"><span class="slot__time">18:00</span><span class="slot__title">Escape Game Mobile</span><span class="slot__seats">5 PLACES</span></a>
+</div>
+<div class="prog-day"><div class="prog-day__head"><h3>Lundi 21 juillet</h3><span class="prog-day__count">2 ACTIVITÉS</span></div>
+<a class="slot" data-cats="creatif" data-title="Atelier Vidéo" href="activite.html"><span class="slot__time">14:00</span><span class="slot__title">Atelier Vidéo</span><span class="slot__seats">6 PLACES</span></a>
+<a class="slot" data-cats="sport" data-title="Tournoi Football" href="activite.html"><span class="slot__time">14:00</span><span class="slot__title">Tournoi Football</span><span class="slot__seats">14 PLACES</span></a>
+</div>
+<div class="prog-day"><div class="prog-day__head"><h3>Mardi 22 juillet</h3><span class="prog-day__count">1 ACTIVITÉ</span></div>
+<a class="slot" data-cats="aventure" data-title="Accrobranche" href="activite.html"><span class="slot__time">10:00</span><span class="slot__title">Accrobranche Forest Park</span><span class="slot__seats">3 PLACES</span></a>
+</div>
+<div class="prog-day"><div class="prog-day__head"><h3>Lundi 28 juillet</h3><span class="prog-day__count">1 ACTIVITÉ</span></div>
+<a class="slot" data-cats="aventure" data-title="Raid Aventure" href="activite.html"><span class="slot__time">08:00</span><span class="slot__title">Raid Aventure</span><span class="slot__seats">8 PLACES</span></a>
+</div>
+</div>
+</section>
+</main>
+<div class="seven8-credit">
+<div class="seven8-credit__brand">
+<span class="badge-mini">MADE BY</span>
+<b>SEVEN8-TECHNOLOGY</b>
+<span style="font-size:.7rem;opacity:.8">★ 2026 ★</span>
+</div>
+</div>
+<footer class="footer"><div class="footer__inner"><div class="footer__brand"><a class="clj-logo" href="index.html"><span class="clj-logo__mark"></span><span class="clj-logo__text">CLJ78<small>Police · Jeunesse</small></span></a><p class="footer__tagline">★ On sert mieux ensemble ★</p></div></div><div class="footer__bar"><div class="footer__bar-inner"><small>© 2026 CLJ78 — Démo</small></div></div></footer>
+<nav class="mobile-nav"><a class="mobile-nav__item" href="index.html"><span class="mobile-nav__icon">⌂</span>Accueil</a><a class="mobile-nav__item" href="activites.html"><span class="mobile-nav__icon">⚡</span>Activités</a><a class="mobile-nav__item is-active" href="programme.html"><span class="mobile-nav__icon">▤</span>Programme</a><a class="mobile-nav__item" href="espace-famille.html"><span class="mobile-nav__icon">◉</span>Espace</a><a class="mobile-nav__item" href="contact.html"><span class="mobile-nav__icon">✉</span>Contact</a></nav>
+<button class="to-top">↑</button>
+<script src="assets/js/minion.js"></script>
+</body>
+</html>

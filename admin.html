@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+
+<html lang="fr">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
+<title>Admin — CLJ78</title>
+<link href="assets/css/minion.css" rel="stylesheet"/>
+</head>
+<body><div style="background:#17304e;color:#fff;text-align:center;padding:9px 14px;font:600 14px system-ui;position:relative;z-index:5">CLJ78 — Démonstration : photos et inscriptions non activées.</div>
+<div aria-hidden="true" class="float-deco" id="float-deco"></div>
+<a class="skip-link" href="#main">Aller au contenu principal</a>
+<div class="demo-banner">🔐 Espace admin — Démo : admin.demo@clj.fr / demo1234</div>
+<header class="clj-header" data-state="closed">
+<div class="clj-header__inner">
+<a class="clj-logo" href="index.html"><span class="clj-logo__mark"></span><span class="clj-logo__text">CLJ78<small>Police · Jeunesse</small></span></a>
+<nav class="clj-nav clj-nav--desktop">
+<ul class="clj-nav__list">
+<li><a class="clj-nav__link" href="index.html">Accueil</a></li>
+<li><a class="clj-nav__link" href="le-clj.html">Le CLJ</a></li>
+<li><a class="clj-nav__link" href="activites.html">Activités</a></li>
+<li><a class="clj-nav__link" href="programme.html">Programme</a></li>
+<li><a class="clj-nav__link" href="adhesion.html">Adhérer</a></li>
+<li><a class="clj-nav__link" href="actualites.html">Actu</a></li>
+<li><a class="clj-nav__link" href="galerie.html">Galerie</a></li>
+<li><a class="clj-nav__link is-active" href="admin.html">⚙ Admin</a></li>
+</ul>
+</nav>
+<div class="clj-header__cta">
+<a class="btn btn--ghost btn--sm" href="espace-famille.html">Espace famille</a>
+<button class="clj-burger"><span></span><span></span><span></span></button>
+</div>
+</div>
+</header>
+<main id="main">
+<section class="section" style="padding:48px 0 24px">
+<div class="container">
+<span class="section-eyebrow">⚙ Administration</span>
+<h1 class="section-title" style="font-size:clamp(2rem,5vw,3.6rem)">Back-office <em>CLJ</em></h1>
+<p class="section-lead">Connecté en tant que <strong>admin.demo@clj.fr</strong> · Démo</p>
+</div>
+</section>
+<section class="section" style="padding-top:0">
+<div class="container">
+<div class="kpi-grid">
+<div class="kpi-card"><div class="kpi-card__label">ADHÉRENTS</div><div class="kpi-card__value">87</div><div class="kpi-card__trend">+12 cette semaine</div></div>
+<div class="kpi-card"><div class="kpi-card__label">JEUNES INSCRITS</div><div class="kpi-card__value">132</div><div class="kpi-card__trend">+18 cette semaine</div></div>
+<div class="kpi-card"><div class="kpi-card__label">RÉSAS TOTALES</div><div class="kpi-card__value">214</div><div class="kpi-card__trend">60% payées</div></div>
+<div class="kpi-card"><div class="kpi-card__label">REVENUS MOIS</div><div class="kpi-card__value">3 412€</div><div class="kpi-card__trend">+8% vs M-1</div></div>
+<div class="kpi-card"><div class="kpi-card__label">DOCS EN ATTENTE</div><div class="kpi-card__value">7</div><div class="kpi-card__trend">À valider</div></div>
+<div class="kpi-card"><div class="kpi-card__label">MÉDICAL ⚕</div><div class="kpi-card__value">5</div><div class="kpi-card__trend">Avec PAI/traitement</div></div>
+</div>
+<div class="fam-tabs" role="tablist" style="margin-top:32px">
+<button class="fam-tab is-active" data-tab="adm-adhs">★ Adhésions à valider</button>
+<button class="fam-tab" data-tab="adm-med">⚕ Fiches médicales</button>
+<button class="fam-tab" data-tab="adm-bk">📋 Toutes les résas</button>
+<button class="fam-tab" data-tab="adm-act">⚡ Gérer activités</button>
+</div>
+<div class="fam-pane is-active" id="adm-adhs">
+<div class="fam-card">
+<h3 class="fam-card__title">Adhésions en attente de validation</h3>
+<table class="fam-table">
+<thead><tr><th>DATE</th><th>PARENT</th><th>JEUNE</th><th>PAIEMENT</th><th>DOCS</th><th></th></tr></thead>
+<tbody>
+<tr><td>13/07</td><td>Mme Dupont<br/>parent.demo@clj.fr</td><td>Emma (12)</td><td><span class="badge badge--fire">⚠ À VALIDER</span></td><td>3/5</td><td><div style="display:flex;gap:6px"><button class="btn btn--cop btn--sm">✓ Valider</button><button class="btn btn--alert btn--sm">Rejeter</button></div></td></tr>
+<tr><td>12/07</td><td>M. Benali</td><td>Yanis (15)</td><td><span class="badge badge--fire">⚠ À VALIDER</span></td><td>5/5</td><td><div style="display:flex;gap:6px"><button class="btn btn--cop btn--sm">✓ Valider</button><button class="btn btn--alert btn--sm">Rejeter</button></div></td></tr>
+<tr><td>11/07</td><td>Mme Leroy</td><td>Inès (13)</td><td><span class="badge" style="background:var(--green);color:#fff">✓ PAYÉ</span></td><td>4/5</td><td><div style="display:flex;gap:6px"><button class="btn btn--cop btn--sm">✓ Valider</button></div></td></tr>
+</tbody>
+</table>
+</div>
+</div>
+<div class="fam-pane" hidden="" id="adm-med">
+<div class="fam-card">
+<h3 class="fam-card__title" style="color:var(--red)">⚕ Fiches sanitaires &amp; alertes médicales</h3>
+<p style="background:#FEE2E2;border-left:4px solid var(--red);padding:14px;border-radius:8px;margin:14px 0;font-size:.85rem;font-weight:700">⚠ Section sensible — Accès limité équipe d'encadrement habilitée. RGPD.</p>
+<table class="fam-table">
+<thead><tr><th>JEUNE</th><th>NÉ(E)</th><th>TRAITEMENT</th><th>PAI</th><th>ALLERGIES</th><th>AUTRE</th></tr></thead>
+<tbody>
+<tr><td>Léo Martin</td><td>15/04/2012</td><td>Ventoline (si crise asthme)</td><td>Non</td><td>Pollens</td><td>Apporte son inhalateur</td></tr>
+<tr><td>Emma Dupont</td><td>22/06/2014</td><td>—</td><td>Non</td><td>—</td><td>Lunettes vue de loin</td></tr>
+<tr><td>Yanis Benali</td><td>08/09/2010</td><td>—</td><td>Non</td><td>—</td><td>—</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+<div class="fam-pane" hidden="" id="adm-bk">
+<div class="fam-card">
+<h3 class="fam-card__title">📋 Toutes les réservations</h3>
+<table class="fam-table">
+<thead><tr><th>DATE</th><th>ACTIVITÉ</th><th>JEUNE</th><th>PAIEMENT</th><th>STATUT</th></tr></thead>
+<tbody>
+<tr><td>13/07</td><td>🛶 Kayak Aventure</td><td>Léo Martin</td><td>15,00 €</td><td><span class="badge badge--fire">À VENIR</span></td></tr>
+<tr><td>13/07</td><td>🌲 Accrobranche</td><td>Yanis Benali</td><td>20,00 €</td><td><span class="badge badge--fire">À VENIR</span></td></tr>
+<tr><td>13/07</td><td>🎬 Atelier Vidéo</td><td>Emma Dupont</td><td>8,00 €</td><td><span class="badge badge--yellow">BIENTÔT</span></td></tr>
+<tr><td>10/07</td><td>🎬 Atelier Vidéo</td><td>Léo Martin</td><td>8,00 €</td><td><span class="badge" style="background:var(--green);color:#fff">PASSÉE ✓</span></td></tr>
+</tbody>
+</table>
+</div>
+</div>
+<div class="fam-pane" hidden="" id="adm-act">
+<div class="fam-grid">
+<article class="card card--cop"><div class="card__media"><div class="card__emoji">🛶</div></div><div class="card__body"><h3 class="card__title">Kayak Aventure</h3><p class="card__desc">8 inscrits · 4 places restantes</p><div style="display:flex;gap:8px;margin-top:10px"><button class="btn btn--ghost btn--sm">Modifier</button><button class="btn btn--alert btn--sm">Annuler</button></div></div></article>
+<article class="card"><div class="card__media"><div class="card__emoji">🌲</div></div><div class="card__body"><h3 class="card__title">Accrobranche</h3><p class="card__desc">9 inscrits · 3 places restantes</p><div style="display:flex;gap:8px;margin-top:10px"><button class="btn btn--ghost btn--sm">Modifier</button><button class="btn btn--alert btn--sm">Annuler</button></div></div></article>
+<article class="card card--alert"><div class="card__media"><div class="card__emoji">⚽</div></div><div class="card__body"><h3 class="card__title">Tournoi Football</h3><p class="card__desc">26 inscrits · 14 places restantes</p><div style="display:flex;gap:8px;margin-top:10px"><button class="btn btn--ghost btn--sm">Modifier</button><button class="btn btn--alert btn--sm">Annuler</button></div></div></article>
+<article class="card card--navy"><div class="card__media" style="background:var(--yellow)"><div class="card__emoji">+</div></div><div class="card__body"><h3 class="card__title" style="color:var(--white)">Ajouter une activité</h3><p class="card__desc" style="color:rgba(255,255,255,.85)">Crée une nouvelle activité au programme</p></div></article>
+</div>
+</div>
+</div>
+</section>
+</main>
+<div class="seven8-credit">
+<div class="seven8-credit__brand">
+<span class="badge-mini">MADE BY</span>
+<b>SEVEN8-TECHNOLOGY</b>
+<span style="font-size:.7rem;opacity:.8">★ 2026 ★</span>
+</div>
+</div>
+<footer class="footer"><div class="footer__inner"><div class="footer__brand"><a class="clj-logo" href="index.html"><span class="clj-logo__mark"></span><span class="clj-logo__text">CLJ78<small>Police · Jeunesse</small></span></a><p class="footer__tagline">★ On sert mieux ensemble ★</p></div></div><div class="footer__bar"><div class="footer__bar-inner"><small>© 2026 CLJ78 — Démo</small></div></div></footer>
+<nav class="mobile-nav"><a class="mobile-nav__item" href="index.html"><span class="mobile-nav__icon">⌂</span>Accueil</a><a class="mobile-nav__item" href="activites.html"><span class="mobile-nav__icon">⚡</span>Activités</a><a class="mobile-nav__item" href="adhesion.html"><span class="mobile-nav__icon">✎</span>Adhérer</a><a class="mobile-nav__item is-active" href="admin.html"><span class="mobile-nav__icon">⚙</span>Admin</a><a class="mobile-nav__item" href="contact.html"><span class="mobile-nav__icon">✉</span>Contact</a></nav>
+<button class="to-top">↑</button>
+<script src="assets/js/minion.js"></script>
+</body>
+</html>

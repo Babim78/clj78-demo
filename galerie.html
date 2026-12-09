@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+
+<html lang="fr">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
+<title>Galerie photos CLJ78 — Sorties, activités, événements</title>
+<link href="assets/css/minion.css" rel="stylesheet"/>
+<style>
+.photo-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:32px 0}
+@media (max-width:980px){.photo-grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:620px){.photo-grid{grid-template-columns:1fr}}
+.photo-card{
+  background:var(--white);border:3px solid var(--navy);
+  border-radius:18px;overflow:hidden;box-shadow:0 6px 0 var(--navy);
+  transition:transform .25s,box-shadow .25s;position:relative;
+}
+.photo-card:hover{transform:translateY(-6px);box-shadow:0 14px 0 var(--navy)}
+.photo-card__img{aspect-ratio:4/3;overflow:hidden;background:var(--cream)}
+.photo-card__img img{width:100%;height:100%;object-fit:cover;transition:transform .35s}
+.photo-card:hover .photo-card__img img{transform:scale(1.05)}
+.photo-card__body{padding:20px 22px 24px}
+.photo-card__cat{display:inline-block;font-family:'Lilita One',sans-serif;font-size:.7rem;letter-spacing:.06em;background:var(--yellow);color:var(--navy);padding:3px 10px;border-radius:99px;border:2px solid var(--navy);text-transform:uppercase}
+.photo-card__title{font-family:'Lilita One',sans-serif;font-size:1.4rem;color:var(--navy);margin:8px 0 6px}
+.photo-card__desc{font-weight:700;color:var(--text-muted);font-size:.9rem;line-height:1.5}
+.photo-card__meta{display:flex;gap:14px;flex-wrap:wrap;font-size:.82rem;color:var(--text-muted);font-weight:700;margin-top:14px;padding-top:12px;border-top:2px dashed var(--border)}
+.photo-card__meta span{display:flex;align-items:center;gap:4px}
+
+.lightbox{
+  position:fixed;inset:0;z-index:9999;background:rgba(0,0,0,.92);
+  display:none;align-items:center;justify-content:center;
+  padding:40px;
+}
+.lightbox.is-open{display:flex}
+.lightbox__img{max-width:90vw;max-height:88vh;object-fit:contain;border-radius:12px;box-shadow:0 20px 60px rgba(0,0,0,.6)}
+.lightbox__close{position:absolute;top:24px;right:24px;background:var(--red);color:#fff;border:3px solid #fff;border-radius:50%;width:48px;height:48px;font-family:'Lilita One',sans-serif;font-size:1.5rem;cursor:pointer;box-shadow:0 6px 0 rgba(0,0,0,.4)}
+.lightbox__caption{position:absolute;bottom:30px;left:50%;transform:translateX(-50%);color:#fff;background:rgba(0,0,0,.7);padding:14px 24px;border-radius:14px;font-weight:700;max-width:80vw;text-align:center}
+</style>
+</head>
+<body><div style="background:#17304e;color:#fff;text-align:center;padding:9px 14px;font:600 14px system-ui;position:relative;z-index:5">CLJ78 — Démonstration : photos et inscriptions non activées.</div>
+<div aria-hidden="true" class="float-deco" id="float-deco"></div>
+<a class="skip-link" href="#main">Aller au contenu principal</a>
+<div class="demo-banner">📸 Galerie photos — Activités réelles CLJ78</div>
+<header class="clj-header" data-state="closed">
+<div class="clj-header__inner">
+<a class="clj-logo" href="index.html"><span class="clj-logo__mark"></span><span class="clj-logo__text">CLJ78<small>POLICE · JEUNESSE</small></span></a>
+<nav class="clj-nav clj-nav--desktop">
+<ul class="clj-nav__list">
+<li><a class="clj-nav__link" href="index.html">Accueil</a></li>
+<li><a class="clj-nav__link" href="le-clj.html">Le CLJ</a></li>
+<li><a class="clj-nav__link" href="activites.html">Activités</a></li>
+<li><a class="clj-nav__link" href="programme.html">Programme</a></li>
+<li><a class="clj-nav__link" href="adhesion.html">Adhérer</a></li>
+<li><a class="clj-nav__link" href="actualites.html">Actu</a></li>
+<li><a class="clj-nav__link is-active" href="galerie.html">Galerie</a></li>
+<li><a class="clj-nav__link" href="contact.html">Contact</a></li>
+</ul>
+</nav>
+<div class="clj-header__cta">
+<a class="btn btn--ghost btn--sm" href="espace-famille.html">Mon espace</a>
+<a class="btn btn--cop btn--sm" href="adhesion.html">Adhérer</a>
+<button class="clj-burger"><span></span><span></span><span></span></button>
+</div>
+</div>
+</header>
+<main id="main">
+<section class="hero" style="min-height:auto;padding:80px 0 50px">
+<div class="hero__bg"></div>
+<div class="hero__inner container" style="grid-template-columns:1fr;text-align:center">
+<div class="hero__content" style="max-width:780px;margin:0 auto;text-align:center">
+<span class="hero__badge">★ Souvenirs du CLJ78 ★</span>
+<h1 class="hero__title">Galerie <em>photos</em></h1>
+<p class="hero__lead" style="margin-inline:auto">
+        🎖️ Les vraies photos de nos activités avec les jeunes du CLJ78. Sorties, séjours, événements. <strong>Clique sur une photo pour l'agrandir.</strong>
+</p>
+</div>
+</div>
+</section>
+<section class="section">
+<div class="container">
+<div class="photo-grid">
+<article class="photo-card" data-cat="Sortie" data-photo="src/assets/img/photos/web/groupe-paris-champs.jpg" data-title="Sortie Place du Trocadéro · Paris">
+<div class="photo-card__img"><img alt="Photographie en attente de validation du droit à l’image" src="assets/img/photos/web/groupe-paris-champs.jpg"/></div>
+<div class="photo-card__body">
+<span class="photo-card__cat">🏛 Sortie</span>
+<h3 class="photo-card__title">Place du Trocadéro · Paris</h3>
+<p class="photo-card__desc">Visite du centre-ville et de la Tour Eiffel avec un groupe du CLJ78. Devant les drapeaux français au Trocadéro.</p>
+<div class="photo-card__meta"><span>📅 Été 2024</span><span>👥 14 jeunes</span></div>
+</div>
+</article>
+<article class="photo-card" data-cat="Découverte" data-photo="src/assets/img/photos/web/moto-bmw-police.jpg" data-title="Découverte de la moto BMW de la Police">
+<div class="photo-card__img"><img alt="Photographie en attente de validation du droit à l’image" src="assets/img/photos/web/moto-bmw-police.jpg"/></div>
+<div class="photo-card__body">
+<span class="photo-card__cat">🏍 Découverte</span>
+<h3 class="photo-card__title">Moto BMW Police — Caserne</h3>
+<p class="photo-card__desc">Découverte de la moto BMW officielle de la Police Nationale. Briefing sécurité et tour du cockpit.</p>
+<div class="photo-card__meta"><span>📅 Vacances Toussaint</span><span>👥 6 jeunes</span></div>
+</div>
+</article>
+<article class="photo-card" data-cat="Aventure" data-photo="src/assets/img/photos/web/ski-alpes-2024.jpg" data-title="Séjour ski dans les Alpes">
+<div class="photo-card__img"><img alt="Photographie en attente de validation du droit à l’image" src="assets/img/photos/web/ski-alpes-2024.jpg"/></div>
+<div class="photo-card__body">
+<span class="photo-card__cat">⛷ Aventure · Ski</span>
+<h3 class="photo-card__title">Séjour ski dans les Alpes</h3>
+<p class="photo-card__desc">Semaine de ski avec moniteurs ESF. Casques et skis prêtés. Encadrement par des Policiers du CLJ78.</p>
+<div class="photo-card__meta"><span>📅 Vacances Hiver</span><span>👥 12 jeunes</span></div>
+</div>
+</article>
+<article class="photo-card" data-cat="Sortie" data-photo="src/assets/img/photos/web/disney-premiere-2024.jpg" data-title="Première exclusive au Disney Theater">
+<div class="photo-card__img"><img alt="Photographie en attente de validation du droit à l’image" src="assets/img/photos/web/disney-premiere-2024.jpg"/></div>
+<div class="photo-card__body">
+<span class="photo-card__cat">🎬 Sortie</span>
+<h3 class="photo-card__title">Avant-première Disney Theater</h3>
+<p class="photo-card__desc">Première exclusive au Disney Theater de Disney. Photos à l'entrée, gyrophares, et la magie en plein écran.</p>
+<div class="photo-card__meta"><span>📅 Été 2024</span><span>👥 18 jeunes</span></div>
+</div>
+</article>
+<article class="photo-card" data-cat="Sécurité" data-photo="src/assets/img/photos/web/pompiers-visite.jpg" data-title="Visite de la caserne des pompiers">
+<div class="photo-card__img"><img alt="Photographie en attente de validation du droit à l’image" src="assets/img/photos/web/pompiers-visite.jpg"/></div>
+<div class="photo-card__body">
+<span class="photo-card__cat">🚒 Sécurité</span>
+<h3 class="photo-card__title">Visite Caserne des Pompiers</h3>
+<p class="photo-card__desc">Rencontre avec les sapeurs-pompiers du Service Départemental d'Incendie et de Secours. Test de la cabine du camion !</p>
+<div class="photo-card__meta"><span>📅 Printemps 2024</span><span>👥 10 jeunes</span></div>
+</div>
+</article>
+<article class="photo-card" data-cat="Éco-citoyenneté" data-photo="src/assets/img/photos/web/cleanup-rambouillet-2024.jpg" data-title="Nettoyage citoyen · Forêt de Rambouillet">
+<div class="photo-card__img"><img alt="Photographie en attente de validation du droit à l’image" src="assets/img/photos/web/cleanup-rambouillet-2024.jpg"/></div>
+<div class="photo-card__body">
+<span class="photo-card__cat">🌱 Éco-citoyenneté</span>
+<h3 class="photo-card__title">Nettoyage Forêt de Rambouillet</h3>
+<p class="photo-card__desc">Action éco-citoyenne : nettoyage de la forêt de Rambouillet, tri des déchets, sensibilisation à la nature.</p>
+<div class="photo-card__meta"><span>📅 Automne 2024</span><span>👥 8 jeunes</span></div>
+</div>
+</article>
+<article class="photo-card" data-cat="Aventure" data-photo="src/assets/img/photos/web/chateau-disney-group.jpg" data-title="Sortie Disneyland Paris · 5 garçons">
+<div class="photo-card__img"><img alt="Photographie en attente de validation du droit à l’image" src="assets/img/photos/web/chateau-disney-group.jpg"/></div>
+<div class="photo-card__body">
+<span class="photo-card__cat">🌟 Sortie</span>
+<h3 class="photo-card__title">Disneyland Paris · 5 garçons</h3>
+<p class="photo-card__desc">Une journée magique à Disneyland Paris pour les 13-17 ans, encadrés par nos deux animateurs.</p>
+<div class="photo-card__meta"><span>📅 Vacances Toussaint</span><span>👥 5 garçons</span></div>
+</div>
+</article>
+</div>
+<div class="hint" style="text-align:center;margin-top:32px">
+      📷 <strong>7 photos vérifiées</strong> · Toutes les photos sont publiées avec l'accord des familles.<br/>
+      Tu veux proposer tes photos ? Écris-nous à <a aria-disabled="true" href="#" onclick="event.preventDefault()" style="color:var(--red);font-weight:800" title="Lien non actif dans la démonstration">contact@clj78.fr</a>
+</div>
+</div>
+</section>
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox">
+<button class="lightbox__close" onclick="closeLightbox()">×</button>
+<img alt="" class="lightbox__img" id="lightbox-img"/>
+<div class="lightbox__caption" id="lightbox-caption"></div>
+</div>
+</main>
+<div class="seven8-credit">
+<div class="seven8-credit__brand">
+<span class="badge-mini">MADE BY</span>
+<b>SEVEN8-TECHNOLOGY</b>
+<span style="font-size:.7rem;opacity:.8">★ 2026 ★</span>
+</div>
+</div>
+<footer class="footer"><div class="footer__inner"><div class="footer__brand"><a class="clj-logo" href="index.html"><span class="clj-logo__mark"></span><span class="clj-logo__text">CLJ78<small>POLICE · JEUNESSE</small></span></a><p class="footer__tagline">★ LA JEUNESSE EST NOTRE FORCE ★</p></div><div class="footer__col"><h4>Le CLJ</h4><ul><li><a href="le-clj.html">Notre projet</a></li></ul></div><div class="footer__col"><h4>Activités</h4><ul><li><a href="activites.html">Catalogue</a></li></ul></div><div class="footer__col"><h4>Adhérer</h4><ul><li><a href="adhesion.html">Inscription</a></li></ul></div></div><div class="footer__bar"><div class="footer__bar-inner"><small>© 2026 CLJ78 — Galerie photos réelles du centre</small></div></div></footer>
+<nav class="mobile-nav"><a class="mobile-nav__item" href="index.html"><span class="mobile-nav__icon">⌂</span>Accueil</a><a class="mobile-nav__item" href="activites.html"><span class="mobile-nav__icon">⚡</span>Activités</a><a class="mobile-nav__item" href="adhesion.html"><span class="mobile-nav__icon">✎</span>Adhérer</a><a class="mobile-nav__item is-active" href="galerie.html"><span class="mobile-nav__icon">◉</span>Galerie</a><a class="mobile-nav__item" href="contact.html"><span class="mobile-nav__icon">✉</span>Contact</a></nav>
+<button class="to-top">↑</button>
+<script src="assets/js/minion.js"></script>
+<script>
+// Lightbox
+function openLightbox(src, title, cat){
+  document.getElementById('lightbox-img').src = src;
+  document.getElementById('lightbox-caption').innerHTML = '<strong>'+cat+'</strong> · '+title;
+  document.getElementById('lightbox').classList.add('is-open');
+}
+function closeLightbox(){ document.getElementById('lightbox').classList.remove('is-open') }
+document.getElementById('lightbox').addEventListener('click', e => { if(e.target.id==='lightbox') closeLightbox() });
+document.addEventListener('keydown', e => { if(e.key==='Escape') closeLightbox() });
+document.querySelectorAll('.photo-card').forEach(card => {
+  card.addEventListener('click', () => {
+    const img = card.querySelector('img').src;
+    const title = card.querySelector('.photo-card__title').textContent;
+    const cat = card.querySelector('.photo-card__cat').textContent;
+    openLightbox(img, title, cat);
+  });
+});
+</script>
+</body>
+</html>
