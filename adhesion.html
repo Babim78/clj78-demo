@@ -28,7 +28,7 @@
 </nav>
 <div class="clj-header__cta">
 <a class="btn btn--ghost btn--sm" href="espace-famille.html">Mon espace</a>
-<button class="clj-burger"><span></span><span></span><span></span></button>
+<button class="clj-burger" type="button" aria-label="Menu de navigation" aria-controls="clj-mobile-menu" aria-expanded="false"><span></span><span></span><span></span></button>
 </div>
 </div>
 </header>
@@ -362,13 +362,13 @@
 </label>
 <div class="grid-3">
 <label class="field"><span class="field__label">📞 Tél. domicile</span>
-<input disabled="disabled" name="resp1_tel_domicile" placeholder="01 23 45 67 89" type="tel"/>
+<input disabled="disabled" name="resp1_tel_domicile" placeholder="Champ désactivé" type="tel"/>
 </label>
 <label class="field"><span class="field__label">📞 Tél. travail</span>
-<input disabled="disabled" name="resp1_tel_travail" placeholder="01 23 45 67 89" type="tel"/>
+<input disabled="disabled" name="resp1_tel_travail" placeholder="Champ désactivé" type="tel"/>
 </label>
 <label class="field"><span class="field__label">📱 Tél. portable</span>
-<input disabled="disabled" name="resp1_tel_portable" placeholder="06 12 34 56 78" required="" type="tel"/>
+<input disabled="disabled" name="resp1_tel_portable" placeholder="Champ désactivé" required="" type="tel"/>
 </label>
 </div>
 <label class="field"><span class="field__label">📧 Email</span>
@@ -445,14 +445,14 @@
 <input disabled="disabled" name="medecin_nom" placeholder="Dr Martin" type="text"/>
 </label>
 <label class="field"><span class="field__label">Téléphone</span>
-<input disabled="disabled" name="medecin_tel" placeholder="01 23 45 67 89" type="tel"/>
+<input disabled="disabled" name="medecin_tel" placeholder="Champ désactivé" type="tel"/>
 </label>
 </div>
 <label class="field"><span class="field__label">Adresse du cabinet</span>
 <input disabled="disabled" name="medecin_adresse" placeholder="Adresse du cabinet médical" type="text"/>
 </label>
 <label class="field"><span class="field__label">N° Sécurité sociale du mineur</span>
-<input disabled="disabled" name="num_ss" pattern="[0-9 ]+" placeholder="ex. 1 04 06 78 012 345 67" type="text"/>
+<input disabled="disabled" name="num_ss" pattern="[0-9 ]+" placeholder="Champ désactivé dans la démonstration" type="text"/>
 </label>
 <label class="field"><span class="field__label">📎 Joindre la carte de mutuelle / assurance</span>
 <input accept="image/*,.pdf" disabled="disabled" name="carte_mutuelle" type="file"/>

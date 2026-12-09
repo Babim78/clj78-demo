@@ -25,6 +25,22 @@
 		/* ---------- Burger ---------- */
 		var burger = document.querySelector( '.clj-burger' );
 		var mobile = document.getElementById( 'clj-mobile-menu' );
+		if ( burger && ! mobile ) {
+			var header = burger.closest( '.clj-header' );
+			var links = header.querySelector( '.clj-nav__list' ).cloneNode( true );
+			links.className = 'clj-mobile-menu__list';
+			var actions = document.createElement( 'div' );
+			actions.className = 'clj-mobile-menu__cta';
+			header.querySelectorAll( '.clj-header__cta a' ).forEach( function ( link ) {
+				actions.appendChild( link.cloneNode( true ) );
+			} );
+			mobile = document.createElement( 'nav' );
+			mobile.id = 'clj-mobile-menu';
+			mobile.className = 'clj-mobile-menu';
+			mobile.setAttribute( 'aria-label', 'Navigation mobile' );
+			mobile.append( links, actions );
+			header.appendChild( mobile );
+		}
 		if ( burger && mobile ) {
 			burger.addEventListener( 'click', function () {
 				var open = mobile.classList.toggle( 'is-open' );
@@ -145,7 +161,7 @@
 		document.querySelectorAll( '[data-demo-book]' ).forEach( function ( btn ) {
 			btn.addEventListener( 'click', function ( e ) {
 				e.preventDefault();
-				window.location.href = 'espace-famille.html#dashboard';
+				window.location.href = 'espace-famille.html#main';
 			} );
 		} );
 	} );
